@@ -2,7 +2,6 @@ Welcome to the coding-training wiki!
 -----
 #프로젝트
 * https://github.com/SeongMinGu/website/blob/main/Courses/programming_with_text/session01/1-03_textInput/index.html 
-
 * https://github.com/dahyunK/AcidRain.git
 ## 참고자료
 * https://solbel.tistory.com/88
