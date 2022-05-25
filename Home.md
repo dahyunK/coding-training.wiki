@@ -1,7 +1,8 @@
 Welcome to the coding-training wiki!
 -----
 #프로젝트
-*https://github.com/SeongMinGu/website/blob/main/Courses/programming_with_text/session01/1-03_textInput/index.html 
+https://github.com/SeongMinGu/website/blob/main/Courses/programming_with_text/session01/1-03_textInput/index.html 
+
 *https://github.com/dahyunK/AcidRain.git
 
 ## 실행시 해야할 것
