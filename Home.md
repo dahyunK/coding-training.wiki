@@ -1,9 +1,8 @@
 Welcome to the coding-training wiki!
 -----
 #프로젝트
-## 커밋
 
-### 실행시 해야할 것
+## 실행시 해야할 것
 * .exe 파일은 레지스트리 편집기로 window정책을 바꿔줘야한다.
 * By 매우 중요 jar 파일을 exe파일로 만들기 위해서는 jsmooth가 있어야하는데 그때 java를 설치해줘야 jsmooth가 실행이 된다.
 # 이미지 링크
