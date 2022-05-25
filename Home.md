@@ -3,13 +3,10 @@ Welcome to the coding-training wiki!
 #프로젝트
 ## 커밋
 
-# 위키
-## 위키 사용법
-위키를 작성할 때 지켜야 할 규칙을 적어봅시다.
 ### 용어 목록
 * 용어1
 * 용어2
-   * 용어2-1
+* 용어2-1
 # 문서링크
  [java.png 이미지] (https://www.google.com/imgres?imgurl=https%3A%2F%2Fimage.yes24.com%2Fgoods%2F74269939%2FXL&imgrefurl=http%3A%2F%2Fwww.yes24.com%2FProduct%2FGoods%2F74269939&tbnid=bZvYdV0pQG6pqM&vet=12ahUKEwjWnZjBq_r3AhX6S_UHHcJWAXoQMygCegUIARDFAQ..i&docid=PEE9RnRxSrs-zM&w=877&h=1200&q=java%20%EC%B1%85%EC%9D%B4%EB%AF%B8%EC%A7%80&ved=2ahUKEwjWnZjBq_r3AhX6S_UHHcJWAXoQMygCegUIARDFAQ)
 
