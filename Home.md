@@ -4,8 +4,14 @@ Welcome to the coding-training wiki!
 * https://github.com/SeongMinGu/website/blob/main/Courses/programming_with_text/session01/1-03_textInput/index.html 
 
 * https://github.com/dahyunK/AcidRain.git
+## 참고자료
+* https://solbel.tistory.com/88
+* https://orange056.tistory.com/64 
+* https://zzarungna.com/1273
+* https://www.youtube.com/watch?v=QVrxiJyLTqU&ab_channel=JavaTutorials101
+* https://math-coding.tistory.com/171
 
-## 실행시 해야할 것
+### 실행시 해야할 것
 * .exe 파일은 레지스트리 편집기로 window정책을 바꿔줘야한다.
 * By 매우 중요 jar 파일을 exe파일로 만들기 위해서는 jsmooth가 있어야하는데 그때 java를 설치해줘야 jsmooth가 실행이 된다.
 # 이미지, 브금 링크
