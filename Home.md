@@ -13,5 +13,7 @@ Welcome to the coding-training wiki!
  [express.png 이미지] (https://www.google.com/imgres?imgurl=http%3A%2F%2Fimage.kyobobook.co.kr%2Fimages%2Fbook%2Flarge%2F570%2Fl9788970509570.jpg&imgrefurl=http%3A%2F%2Fwww.kyobobook.co.kr%2Fproduct%2FdetailViewKor.laf%3FmallGb%3DKOR%26ejkGb%3DKOR%26barcode%3D9788970509570&tbnid=pST1mz3BzWehGM&vet=12ahUKEwi05eL0rPr3AhXIBaYKHUCxAvkQMygDegUIARC3AQ..i&docid=DEwD6JWJETeKGM&w=198&h=253&q=c%EC%96%B8%EC%96%B4%20%EC%B1%85%20%EC%9D%B4%EB%AF%B8%EC%A7%80&ved=2ahUKEwi05eL0rPr3AhXIBaYKHUCxAvkQMygDegUIARC3AQ )
 
  [samplewave 음악] (https://file-examples.com/index.php/sample-audio-files/sample-wav-download/)
+
  [samplewave2 음악] (https://www2.cs.uic.edu/~i101/SoundFiles/)
+
  [samplewave3 음악] (https://www2.cs.uic.edu/~i101/SoundFiles/)
