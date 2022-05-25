@@ -1,9 +1,9 @@
 Welcome to the coding-training wiki!
 -----
 #프로젝트
-https://github.com/SeongMinGu/website/blob/main/Courses/programming_with_text/session01/1-03_textInput/index.html 
+* https://github.com/SeongMinGu/website/blob/main/Courses/programming_with_text/session01/1-03_textInput/index.html 
 
-*https://github.com/dahyunK/AcidRain.git
+* https://github.com/dahyunK/AcidRain.git
 
 ## 실행시 해야할 것
 * .exe 파일은 레지스트리 편집기로 window정책을 바꿔줘야한다.
